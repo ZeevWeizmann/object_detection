@@ -63,6 +63,24 @@ The architecture follows the standard object detection pipeline presented in the
 YOLOX is widely used in both academic research and industrial applications, making it a suitable and
 relevant choice for experimenting with object detection on MOT datasets.
 
+In this Lab, the **YOLOX-s** model was used for all experiments.
+
+This model was selected as a balanced trade-off between detection accuracy and computational efficiency.
+While larger YOLOX variants (e.g., YOLOX-m, YOLOX-l, YOLOX-x) can achieve higher accuracy, they require significantly more computation and slower inference, which is unnecessary for this assignment.
+
+According to the official YOLOX benchmark:
+
+- **Model:** YOLOX-s
+- **Input size:** 640
+- **mAP (IoU 0.5:0.95, val):** 40.5
+- **mAP (IoU 0.5:0.95, test):** 40.5
+- **Inference speed (V100):** 9.8 ms
+- **Number of parameters:** 9.0M
+- **FLOPs:** 26.8G
+
+YOLOX-s provides sufficiently strong detection performance while remaining fast and lightweight.
+This makes it well suited for processing multiple MOT frames efficiently and ensures reproducible experimentation within the scope of the object detection assignment.
+
 Official repository:  
 https://github.com/Megvii-BaseDetection/YOLOX
 
