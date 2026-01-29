@@ -7,9 +7,9 @@ Project page: https://zeevweizmann.github.io/object_detection/
 
 ---
 
-## Goal of the Project
+## Goal of the Lab
 
-The goal of this project was to perform a controlled object detection experiment on multiple MOT sequences in order to:
+The goal of this Lab was to perform a controlled object detection experiment on multiple MOT sequences in order to:
 
 - select five different MOT sequences,
 - extract at least two temporally distant frames from each sequence,
@@ -18,7 +18,7 @@ The goal of this project was to perform a controlled object detection experiment
 - save detection results in a structured, machine-readable text format for each frame.
 
 This setup enables both qualitative inspection of detection results and further quantitative processing.
-This project focuses on object detection as a prerequisite for multi-object tracking.
+This lab focuses on object detection as a prerequisite for multi-object tracking.
 
 ---
 
@@ -44,7 +44,7 @@ In the implementation, sequence names were normalized by removing the detector-s
 
 ## Model Choice: YOLOX
 
-YOLOX (developed by Megvii) was selected as the object detector in this project, as it was explicitly introduced and discussed during the lecture.
+YOLOX (developed by Megvii) was selected as the object detector in this lab, as it was explicitly introduced and discussed during the lecture.
 
 YOLOX is a modern single-stage object detection algorithm that builds upon the YOLO family while introducing several important improvements:
 
